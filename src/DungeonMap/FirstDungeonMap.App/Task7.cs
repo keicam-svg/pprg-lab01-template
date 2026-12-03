@@ -40,7 +40,7 @@ public static class Task7
         int height = map.GetLength(0);
         int width = map.GetLength(1);
  
-        Console.WriteLine("\n=== RAPORT MAPY ===");
+        Console.WriteLine("\n=== WIELKI RAPORT MAPY ===");
         Console.WriteLine($"Szerokość: {width}");
         Console.WriteLine($"Wysokość: {height}");
         Console.WriteLine($"Liczba wszystkich pól: {map.Length}");

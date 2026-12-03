@@ -127,7 +127,7 @@ public static class Program
 
             Console.WriteLine(
                 $"({x}, {y}) -> wewnątrz: {DungeonMap.IsInside(map, x, y)}, " +
-                $"dostępne: {DungeonMap.IsWalkable(map, x, y)}");
+                $"Dostępne: {DungeonMap.IsWalkable(map, x, y)}");
         }
     }
 

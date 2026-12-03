@@ -117,7 +117,7 @@ public static class DungeonMap
             errors.Add("Brak skarbów.");
  
         if (!IsInside(map, playerX, playerY))
-            errors.Add("Gracz znajduje się poza mapą.");
+            errors.Add("Gracz znajduje się poza Mapą.");
         else if (map[playerY, playerX] == '#')
             errors.Add("Gracz znajduje się na ścianie.");
  

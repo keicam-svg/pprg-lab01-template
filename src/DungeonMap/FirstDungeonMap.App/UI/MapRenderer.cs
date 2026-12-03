@@ -32,7 +32,7 @@ public static class MapRenderer
     // Wyświetlanie legendy
     public static void PrintLegend()
     {
-        Console.WriteLine("Legenda:");
+        Console.WriteLine("Legenda tutaj:");
         Console.WriteLine("# - ściana");
         Console.WriteLine(". - podłoga");
         Console.WriteLine("$ - skarb");
